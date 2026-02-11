@@ -1,0 +1,24 @@
+[project]
+name = "test"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "dotenv>=0.9.9",
+    "google-genai>=1.62.0",
+    "google-generativeai>=0.8.6",
+    "groq>=1.0.0",
+    "huggingface-hub>=1.4.1",
+    "librosa>=0.11.0",
+    "matplotlib>=3.10.8",
+    "numpy>=2.3.5",
+    "onnxruntime>=1.24.1",
+    "openai>=2.18.0",
+    "scipy>=1.17.0",
+    "sounddevice>=0.5.5",
+    "speechbrain>=1.0.3",
+    "torch==2.10.0",
+    "torchaudio==2.10.0",
+    "webrtcvad>=2.0.10",
+]
