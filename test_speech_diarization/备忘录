@@ -1,0 +1,1 @@
+手机上的speaker diarization model需要下载onxx格式，地址：https://github.com/k2-fsa/sherpa-onnx/releases/download/speaker-recongition-models/3dspeaker_speech_eres2net_sv_en_voxceleb_16k.onnx

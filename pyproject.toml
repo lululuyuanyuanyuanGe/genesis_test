@@ -16,6 +16,7 @@ dependencies = [
     "onnxruntime>=1.24.1",
     "openai>=2.18.0",
     "scipy>=1.17.0",
+    "sherpa-onnx>=1.12.24",
     "sounddevice>=0.5.5",
     "speechbrain>=1.0.3",
     "torch==2.10.0",

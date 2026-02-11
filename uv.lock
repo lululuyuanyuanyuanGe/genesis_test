@@ -2349,6 +2349,44 @@ wheels = [
 ]
 
 [[package]]
+name = "sherpa-onnx"
+version = "1.12.24"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/7e/9c/52828f677bd01b0edf80737aa8c735a9c1b33ef54273b2d89c6be7d1c1b3/sherpa_onnx-1.12.24.tar.gz", hash = "sha256:714bb16007b19906dacfabffbeb8f3a1fe378880ee45309705637e698a0ec962", size = 746600, upload-time = "2026-02-10T04:42:09.589Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/ba/b6/fcd648618e958b917101ffd1c1d5526fd95be6f8e96b7fb9ecea595fcaae/sherpa_onnx-1.12.24-cp311-cp311-linux_armv7l.whl", hash = "sha256:c42452df2c6e9b6f5effef2658fa9718b8fcef9e3c0552fb61358272ce8570d3", size = 11030404, upload-time = "2026-02-10T06:41:12.2Z" },
+    { url = "https://files.pythonhosted.org/packages/81/90/48ca0f06b0b132f9766e0e54f4b6eb90093ef085e03bc95f1e15ceb275a1/sherpa_onnx-1.12.24-cp311-cp311-macosx_10_15_universal2.whl", hash = "sha256:d2b7f3916d49c8693bfc56ad5d4d0468afc57270be8c54c5f3d55c907ac7757f", size = 4146810, upload-time = "2026-02-10T09:31:01.77Z" },
+    { url = "https://files.pythonhosted.org/packages/67/6c/7daeb1f04117b6f9ac906b496c13e0fbc8e6f25987037f93c48badfeaff2/sherpa_onnx-1.12.24-cp311-cp311-macosx_10_15_x86_64.whl", hash = "sha256:1e1d479e84989e9d5cd705be6208068b010450024962c9de3060c620510aff2e", size = 2198090, upload-time = "2026-02-10T09:00:50.597Z" },
+    { url = "https://files.pythonhosted.org/packages/f7/64/a3bc34b236b3c98f5d1f20949f2c4a8d3b8fd07224c18c55bc962955d8d2/sherpa_onnx-1.12.24-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:be6543d5174d084846fd41d72acd4f947cde6d8908c27569bd3dcaed46e3a798", size = 1981456, upload-time = "2026-02-10T08:50:24.469Z" },
+    { url = "https://files.pythonhosted.org/packages/38/ec/fe6099fe6ffe1d17d48379bbe8b921456752f22f07c13da74dc10ea45afa/sherpa_onnx-1.12.24-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:1bf868e12217640817cf97c6d890becfe6a4dc32dea2845109ad087a7746da97", size = 4034307, upload-time = "2026-02-10T04:57:19.138Z" },
+    { url = "https://files.pythonhosted.org/packages/93/40/66b33b1eff51bc76e395da0b97e16f9165622d7e50c5e5f298ec46d8a0b8/sherpa_onnx-1.12.24-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:19246be54d79a70b74810935d92743108a75a9d964a86e10f00bf09093ec841d", size = 4239358, upload-time = "2026-02-10T05:21:55.97Z" },
+    { url = "https://files.pythonhosted.org/packages/c0/06/0ef0164b72322b6587bb8f26967f8fe875ab50d27dffce4a82b620ac0047/sherpa_onnx-1.12.24-cp311-cp311-win32.whl", hash = "sha256:1f92ba3afacb9bfc5c111b6718853c503005caaaf74ba9e2d95b8e901893d055", size = 1730446, upload-time = "2026-02-10T05:07:56.5Z" },
+    { url = "https://files.pythonhosted.org/packages/d2/d3/93f58cb5bef709bfb39ee3b59f118ecca86a51d87b7ba09dde6bfc1d2ae0/sherpa_onnx-1.12.24-cp311-cp311-win_amd64.whl", hash = "sha256:7b874949c7ea4b33b895ecf37a427861473299fe139a1c21681276ecba04cd7b", size = 2049779, upload-time = "2026-02-10T04:57:32.73Z" },
+    { url = "https://files.pythonhosted.org/packages/f5/10/379ebf19f72b929fdcec8a486adf96969a5eb7e7ab721a6ae8d11031da99/sherpa_onnx-1.12.24-cp312-cp312-linux_armv7l.whl", hash = "sha256:86f0311981f8505d62c73793b255b7ce4c1bacdf21440f148501787d989a8bd2", size = 11034065, upload-time = "2026-02-10T06:18:19.599Z" },
+    { url = "https://files.pythonhosted.org/packages/cb/b0/c6d1a192ec010997d06dba45b763bbdb3572d1ae9c31e20702371126d525/sherpa_onnx-1.12.24-cp312-cp312-macosx_10_15_universal2.whl", hash = "sha256:eb99490b8ebf56cecf638c9232f862541548a806dc20293b23568ee1bbd138fb", size = 4164870, upload-time = "2026-02-10T09:20:02.447Z" },
+    { url = "https://files.pythonhosted.org/packages/ee/a0/ee85cbfa3b22783a69a19e670d94ed1d25536e4e2fc30f8e0ad8d9c7dda5/sherpa_onnx-1.12.24-cp312-cp312-macosx_10_15_x86_64.whl", hash = "sha256:80d51f55e28a6a43a64f6b78c1078a65f5850152fba3f9e7d033b27b3833e3c2", size = 2211151, upload-time = "2026-02-10T08:50:58.869Z" },
+    { url = "https://files.pythonhosted.org/packages/5a/26/d4432b29afaf018fd3a4f96e6c937296b67d160ea9f4fc90ec2c22e7b5ad/sherpa_onnx-1.12.24-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:201538eb3eb707ef82f9b654028f2730d14efe18d1d4705f612a63ebea27d573", size = 1985749, upload-time = "2026-02-10T08:46:05.186Z" },
+    { url = "https://files.pythonhosted.org/packages/1d/76/da41562dbfd0f936305195c06a5e83104dc1af0e5cd5bd59bfeab2e388aa/sherpa_onnx-1.12.24-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:d2b14e8a5b049d1c2d06acc716b68f7fbff79aee981af89571569d2023efdab5", size = 4036252, upload-time = "2026-02-10T04:21:21.79Z" },
+    { url = "https://files.pythonhosted.org/packages/ee/64/0c8596d3313eff04ea2aac81d958de2145758a1d3ec0161fcc01f76ef96e/sherpa_onnx-1.12.24-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:206fe3aaca8d4d579fed41ba2dcabb41d612e8d0dcfc2059135d5a6047bf64e9", size = 4239390, upload-time = "2026-02-10T05:33:33.329Z" },
+    { url = "https://files.pythonhosted.org/packages/19/67/b748b333384f4054e4dd987554e49ec4d9029eb88deb3029e608f269b17c/sherpa_onnx-1.12.24-cp312-cp312-win32.whl", hash = "sha256:c72d2ae15033e89e4105318a0c8e9a68a4a3f10503eb0fd7b4de5b20677c6913", size = 1732972, upload-time = "2026-02-10T05:19:22.505Z" },
+    { url = "https://files.pythonhosted.org/packages/28/48/3129f4c4bd7fe09c868228e313b415249a5a343c5ad21b9251a1e02b1451/sherpa_onnx-1.12.24-cp313-cp313-linux_armv7l.whl", hash = "sha256:3b9c6b79ade3829222073d7f4d74f48d20ea676235c0119376212d98e4e63c28", size = 11033173, upload-time = "2026-02-10T06:31:06.685Z" },
+    { url = "https://files.pythonhosted.org/packages/4a/ca/d699d09af9f4be86b28aabb482572946187556484ad483219f6d08da280a/sherpa_onnx-1.12.24-cp313-cp313-macosx_10_15_universal2.whl", hash = "sha256:917129f08ff8ce57da94dfd3c79aa5cabecec3d3a7a2f28fb25bca0a0240b7e0", size = 4164822, upload-time = "2026-02-10T09:33:48.166Z" },
+    { url = "https://files.pythonhosted.org/packages/9d/57/b501383969ba7dadc0cd88b7411b7f1d11be168b7614b1b306f97c43ed35/sherpa_onnx-1.12.24-cp313-cp313-macosx_10_15_x86_64.whl", hash = "sha256:5a809d3df6a5919f2b53f5838ffae63b568d9fc80f7c0de5433df244038927c5", size = 2211076, upload-time = "2026-02-10T08:59:01.355Z" },
+    { url = "https://files.pythonhosted.org/packages/7a/8b/da4bf16a7ab950ccc5a7fe8544e7c350139d1775833fe98e721be1ad17bd/sherpa_onnx-1.12.24-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:f761602ceb4e64794306fde77a57b348a1faa262b2ebce28bf97a6c67f3c45f1", size = 1985730, upload-time = "2026-02-10T08:45:03.195Z" },
+    { url = "https://files.pythonhosted.org/packages/fe/0e/1f53920f5e07d0f399400d812460a76fe8f7ee060810fa03f5f19e0b398b/sherpa_onnx-1.12.24-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:74bd3c7d9f66bca3b60182cffe975d4cfe53581020b991629496e76f340b2e80", size = 4036179, upload-time = "2026-02-10T04:39:23.766Z" },
+    { url = "https://files.pythonhosted.org/packages/18/10/f24dde50b0a487a2057934d035627188d86a06619e45cd0685a477c26da0/sherpa_onnx-1.12.24-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:35640bff1a99040eacf69c9c000b4a5944346e749bd4b3fb6578626dd7b137a8", size = 4238737, upload-time = "2026-02-10T05:02:28.137Z" },
+    { url = "https://files.pythonhosted.org/packages/ad/e0/5dc69310c82567606fb8b0986f3da24ffba8ef9bb60d28910e4306fa3b27/sherpa_onnx-1.12.24-cp313-cp313-win32.whl", hash = "sha256:13ac6ce1ad03ac12b35f790a1af840ec8d64f19a06edf65bf3405839c2be7cc3", size = 1732869, upload-time = "2026-02-10T05:18:37.422Z" },
+    { url = "https://files.pythonhosted.org/packages/09/45/5f82bc49d5e507fbc6344322731dadac2440eed218d291cbf72ae7c5dda0/sherpa_onnx-1.12.24-cp313-cp313-win_amd64.whl", hash = "sha256:c44a2254f9d0388680c3225228a5be7fd47e1fe91553190e7e48f02b3a0338d6", size = 2048110, upload-time = "2026-02-10T04:46:52.998Z" },
+    { url = "https://files.pythonhosted.org/packages/83/7d/53d155bade21ad5b9bd1a7a51e5742e413f0caa99b7efa7ba44a69ee4396/sherpa_onnx-1.12.24-cp314-cp314-linux_armv7l.whl", hash = "sha256:86a03d88250ff315e3841dc060c543d71772569d871a56f7486c6da034c3ede2", size = 11031909, upload-time = "2026-02-10T06:26:41.097Z" },
+    { url = "https://files.pythonhosted.org/packages/7c/37/3503a99e35626877686b5c597dc869f9a10c7750ce3454348841fae3ca01/sherpa_onnx-1.12.24-cp314-cp314-macosx_10_15_universal2.whl", hash = "sha256:54b27c4d238d136b9aa9ed2c681b2846e7efcfc2697c6c4b9dfd1afd348be799", size = 4168327, upload-time = "2026-02-10T09:20:06.78Z" },
+    { url = "https://files.pythonhosted.org/packages/bc/54/327384ec8ad0b66886d6d1c1a5a87417bc7d2cade7f3950d6324e51bb7ce/sherpa_onnx-1.12.24-cp314-cp314-macosx_10_15_x86_64.whl", hash = "sha256:52834932bf0725882b056cd88ba71b5fdc3f39a2d8d56e180cb38b302516731e", size = 2211817, upload-time = "2026-02-10T08:52:12.277Z" },
+    { url = "https://files.pythonhosted.org/packages/2c/8f/b3ffb2edd76bb8fc6a92f3e9d093b072e007da4e1c69b1344500fefe1df0/sherpa_onnx-1.12.24-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:a02d282f04918cc2d21fcfc4c6edeaf025ee0ce570e8b3df8140749d7ad35977", size = 1988661, upload-time = "2026-02-10T08:55:15.456Z" },
+    { url = "https://files.pythonhosted.org/packages/e1/4b/6cf524c605bc14d5b1d1cadfb609982fecdc4390d3f300bb7df4b858bd0e/sherpa_onnx-1.12.24-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:80a2b872c30e3fbd7f58d0cf21c53467df554502a35be1c7e9e2c48abea2e11d", size = 4040149, upload-time = "2026-02-10T04:57:47.129Z" },
+    { url = "https://files.pythonhosted.org/packages/b5/9b/ddab8668711ed7fa619f6a0d8645c49cf5b39342119adc721c23f2ed4a0a/sherpa_onnx-1.12.24-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:a3cb6725bfd86323180a1e64b77dce982b54e04ef9370ae56cf52296a12e123a", size = 4240790, upload-time = "2026-02-10T05:28:05.925Z" },
+    { url = "https://files.pythonhosted.org/packages/ac/6d/8dc4167c678fc590537533e7fcb09af23adf2a4f5cc328b3319e3d4c3e76/sherpa_onnx-1.12.24-cp314-cp314-win32.whl", hash = "sha256:e6c212967e62d181f2cc5de49d2100eb54b183f1c34736c4560298a7d0f8af54", size = 1768370, upload-time = "2026-02-10T04:31:50.849Z" },
+]
+
+[[package]]
 name = "six"
 version = "1.17.0"
 source = { registry = "https://pypi.org/simple" }
@@ -2519,6 +2557,7 @@ dependencies = [
     { name = "onnxruntime" },
     { name = "openai" },
     { name = "scipy" },
+    { name = "sherpa-onnx" },
     { name = "sounddevice" },
     { name = "speechbrain" },
     { name = "torch" },
@@ -2539,6 +2578,7 @@ requires-dist = [
     { name = "onnxruntime", specifier = ">=1.24.1" },
     { name = "openai", specifier = ">=2.18.0" },
     { name = "scipy", specifier = ">=1.17.0" },
+    { name = "sherpa-onnx", specifier = ">=1.12.24" },
     { name = "sounddevice", specifier = ">=0.5.5" },
     { name = "speechbrain", specifier = ">=1.0.3" },
     { name = "torch", specifier = "==2.10.0" },
